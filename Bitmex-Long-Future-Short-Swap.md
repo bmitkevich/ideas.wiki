@@ -1,5 +1,3 @@
-$a_1$
-
 - $P$ = XBT.USD = bitmex swap	
 - $F^{(1),(2)}$ = XBT.1!, XBT.2! = bitmex quarterly futures (nearest and next)
 
