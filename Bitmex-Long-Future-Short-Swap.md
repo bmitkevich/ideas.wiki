@@ -17,3 +17,8 @@ Funding $G(t)$ is funding paid to swap shorts every 8 hours.
 
 Long $S(t)$ means long future, short swap, getting funding G(t)
 Short $S(t)$ means short future, long swap, paying funding G(t)
+
+
+#### Pics
+![fut&swap](XBTH18.BITMEX-and-XBTUSD.BITMEX.png) 
+![spread=fut-swap](XBTH18.BITMEX-XBTUSD.BITMEX.png) 
