@@ -1,3 +1,6 @@
+To view formulas plz install chrome ext
+https://chrome.google.com/webstore/detail/github-with-mathjax/ioemnmodlmafdkllaclgeombjnmnbima
+
 ### Long Bitmex Future, Short Bitmex Swap
 
 #### Definitions
