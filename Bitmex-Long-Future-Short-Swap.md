@@ -32,9 +32,11 @@ Short $S(t)$ means short future, long swap, paying funding G(t)
 - Note that empirically (graphically) we have 2 weeks mean reversion
 
 - Test period includes the very end of bullish cycle (to 20k and sharp corrections after it)
+
 ### Future research
 
 - calculate mean reversion time
 - extend backtest to include 2yrs of data
 - cross validate
 
+- TODO: add R code, probably make shiny app
